@@ -1,0 +1,9 @@
+venv/
+.env
+users.db
+logs/
+__pycache__/
+*.pyc
+*.session
+*.session-journal
+.DS_Store
