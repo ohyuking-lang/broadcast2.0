@@ -35,7 +35,8 @@ async def cmd_start(message: types.Message):
         "- /remove_assistant: Remove an assistant\n"
         "- /set_auto_reply: Set auto-reply for an assistant\n"
         "- /broadcast: Start a broadcast to groups\n"
-        "- /stats: Show subscriber stats"
+        "- /stats: Show subscriber stats\n"
+        "- /deploy: Deploy the bot to a VPS (owner only)"
     )
 
     # Create inline keyboard
